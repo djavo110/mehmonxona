@@ -49,9 +49,9 @@ def del_room(request, pk):
     return render(request, 'index.html', {"room": room})
 
 def deal_room_view(request):
-    deal_room = rooms.objects.all()  
+    all_rooms = rooms.objects.all()  
     deals = deal.objects.all()
-    return render(request, 'deal_list.html', {'deal_room': deal_room, 'deals': deals})
+    return render(request, 'deal_list.html', {'deal_room': all_rooms, 'deal': deals})
 
 
 
